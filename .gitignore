@@ -1,5 +1,31 @@
-# Ignorar la carpeta del entorno virtual de Python
+# Entornos virtuales
 venv/
+.venv/
 
-# Ignorar el archivo de variables de entorno
+# Secretos y configuración local
 .env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Herramientas
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Capturas de trabajo de la revisión de diseño
+.impeccable/review/

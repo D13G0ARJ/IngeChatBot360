@@ -1,4 +1,4 @@
-google-generativeai
-python-dotenv
-Pillow # Para manejar imágenes en Tkinter si las usas en la UI
-customtkinter    
+customtkinter>=5.2.2
+google-genai>=1.0
+Pillow>=10.1
+python-dotenv>=1.0
