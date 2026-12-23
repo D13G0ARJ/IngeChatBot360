@@ -4,7 +4,7 @@
 
 </div>
 
-# IngeChat 360° - UNEFA 🤖
+# IngeChat 360° - UNEFA
 
 **[▶ Probar la demo en vivo](https://inge-chat-bot360-nexts.vercel.app)**
 
@@ -12,286 +12,228 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-![IngeChat 360° respondiendo en el navegador](docs/captura.png)
+> Asistente que orienta a estudiantes sobre las carreras de Ingeniería de la **UNEFA, Núcleo Miranda, Sede Los Teques**: Sistemas, Mecánica, Telecomunicaciones y Eléctrica. Responde primero desde una base de conocimiento local y solo recurre a Google Gemini cuando la consulta lo necesita, lo que reduce el costo y el tiempo de respuesta.
 
-> Asistente que orienta a estudiantes sobre las carreras de Ingeniería. Responde primero desde una base de conocimiento local y solo recurre a Google Gemini cuando la consulta es compleja, lo que reduce el costo y el tiempo de respuesta.
+El proyecto tiene dos ediciones que comparten la misma base de conocimiento (`data/`):
 
-## 📋 Descripción
+| Edición | Tecnología | Para qué |
+|---|---|---|
+| **Web** | Next.js (React), desplegada en Vercel | Usarla desde el navegador, sin instalar nada: [demo en vivo](https://inge-chat-bot360-nexts.vercel.app) |
+| **Escritorio** | Python y CustomTkinter | Usarla en una PC, también sin conexión ni clave de IA |
 
-**IngeChat 360°** es un chatbot inteligente especializado en proporcionar información detallada sobre las carreras de Ingeniería de la Universidad Nacional Experimental Politécnica de la Fuerza Armada Bolivariana (UNEFA), Núcleo Miranda, Sede Los Teques. 
+| Web | Escritorio |
+|---|---|
+| ![IngeChat 360° respondiendo en el navegador](docs/captura.png) | ![Pensum de Ingeniería de Sistemas como tabla por semestre](docs/images/pensum.png) |
 
-El chatbot está diseñado para asistir a estudiantes actuales y futuros con consultas académicas y profesionales relacionadas con las cuatro carreras de ingeniería disponibles en la institución. 
+## Contenido
 
-## 🎯 Misión y Visión
+- [Qué hace](#qué-hace)
+- [Edición web](#edición-web)
+- [Edición de escritorio](#edición-de-escritorio)
+- [Arquitectura](#arquitectura)
+- [Base de conocimiento](#base-de-conocimiento)
+- [Desarrollo](#desarrollo)
+- [Limitaciones](#limitaciones)
 
-### Misión
-La UNEFA, a través de IngeChat 360°, busca modernizar y optimizar los procesos de divulgación de información académica y profesional, ofreciendo acceso inmediato, interactivo y personalizado a información clave sobre las carreras de Ingeniería. 
+## Qué hace
 
-### Visión
-IngeChat 360° posiciona a la UNEFA como una institución a la vanguardia en el uso estratégico de soluciones tecnológicas accesibles para la gestión educativa, modernizando la comunicación y orientación estudiantil. 
+- **Pensum como tabla real**: código, asignatura y unidades de crédito por semestre.
+- **Ficha de cada carrera**: descripción, perfil del egresado, salidas profesionales y duración.
+- **Preguntas frecuentes**: requisitos de inscripción, becas, horarios, biblioteca virtual y más.
+- **Memoria de contexto**: después de hablar de una carrera, «¿y cuánto dura?» se entiende sola.
+- **Origen declarado**: cada respuesta indica si viene de los datos de la sede, de un resumen estimado o de la IA.
+- **Prudente por diseño**: solo responde en local lo que entiende por completo; el resto va a la IA en lugar de arriesgar una respuesta equivocada.
+- **Interfaz «Expediente académico»**: índice de carreras siempre visible, modo claro y oscuro, siguientes pasos sugeridos y copia de respuestas con clic derecho.
 
-## 🏫 Carreras Disponibles
+Esta lista describe la edición de escritorio, que es la más completa. La edición web sigue el mismo enfoque (datos locales primero, Gemini después) con una interfaz de chat más sencilla.
 
-El chatbot proporciona información especializada sobre las siguientes carreras de ingeniería:
+## Edición web
 
-- **Ingeniería de Sistemas**
-- **Ingeniería Mecánica** 
-- **Ingeniería en Telecomunicaciones**
-- **Ingeniería Eléctrica** 
+Interfaz en Next.js (React) con un endpoint de chat en `/api/chat`. Vercel no puede ejecutar una aplicación de escritorio, así que esta edición tiene su propia lógica en `app/api/chat/route.js`, que lee los mismos archivos de `data/`.
 
-## ✨ Características Principales
-
-### Funcionalidades Iniciales
-- **Descripción general de carreras**: Perfil del egresado, áreas de estudio y competencias
-- **Plan de estudios**: Materias, pensum y duración de cada carrera
-- **Áreas de especialización** disponibles
-- **Salidas profesionales y campo laboral** detalladas
-- **Requisitos y procesos de inscripción** (guía básica)
-- **Actividades extracurriculares**: Grupos de investigación y proyectos estudiantiles 
-
-### Capacidades Técnicas
-- **Respuestas inteligentes híbridas**: Combina datos locales con IA de Google Gemini 
-- **Interfaz gráfica moderna**: Desarrollada con CustomTkinter 
-- **Modo claro/oscuro**: Cambio dinámico de tema 
-- **Botones de respuesta rápida**: Navegación intuitiva 
-- **Indicador de escritura animado**: Retroalimentación visual 
-
-## 🏗️ Arquitectura del Sistema
-
-### Estructura del Proyecto
-
-```
-IngeChatBot360/
-├── src/
-│   ├── core/
-│   │   ├── chatbot_logic.py    # Lógica principal del chatbot
-│   │   └── data_manager.py     # Gestión de datos locales
-│   ├── gui/
-│   │   ├── main_window.py      # Ventana principal
-│   │   ├── chat_bubble.py      # Burbujas de chat
-│   │   └── scrollable_frame.py # Marco desplazable
-│   ├── utils/
-│   │   ├── config.py           # Configuración
-│   │   └── gemini_api.py       # API de Google Gemini
-│   └── main.py                 # Punto de entrada
-├── data/
-│   ├── carreras/               # Información por carrera
-│   ├── faqs.json              # Preguntas frecuentes
-│   ├── training_data.json     # Datos de entrenamiento
-│   └── unefa_info.json        # Información institucional
-├── assets/
-│   └── styles/                # Recursos visuales
-└── list_models.py             # Utilidad para listar modelos
-```
-
-### Componentes Principales
-
-#### 1. Motor de Lógica (`ChatbotLogic`)
-Procesa los mensajes del usuario con un enfoque híbrido que prioriza los datos locales antes de consultar la IA. 
-
-#### 2. Gestor de Datos (`DataManager`)
-Administra la información local almacenada en archivos JSON, incluyendo carreras, FAQs e información institucional. 
-
-#### 3. API de Gemini (`GeminiAPI`)
-Integra con Google Gemini 1.5 Flash para respuestas inteligentes cuando no hay datos locales disponibles. 
-
-#### 4. Interfaz Gráfica (`MainWindow`)
-Proporciona una experiencia de usuario moderna y responsive con CustomTkinter. 
-
-## 🛠️ Tecnologías Utilizadas
-
-- **Python 3.x**: Lenguaje de programación principal
-- **CustomTkinter**: Framework para interfaz gráfica moderna 
-- **Google Generative AI (Gemini)**: Modelo de IA para respuestas inteligentes 
-- **PIL (Pillow)**: Procesamiento de imágenes 
-- **python-dotenv**: Gestión de variables de entorno 
-- **JSON**: Almacenamiento de datos estructurados
-
-## 🚀 Instalación y Configuración
-
-### Prerrequisitos
-- Python 3.8 o superior
-- Clave API de Google Gemini
-
-### Pasos de Instalación
-
-1. **Clonar el repositorio**
-   ```bash
-   git clone https://github.com/D13G0ARJ/IngeChatBot360.git
-   cd IngeChatBot360
-   ```
-
-2. **Instalar dependencias**
-   ```bash
-   pip install customtkinter pillow google-generativeai python-dotenv
-   ```
-
-3. **Configurar variables de entorno**
-   Crear un archivo `.env` en la raíz del proyecto:
-   ```env
-   GEMINI_API_KEY=tu_clave_api_aqui
-   ``` 
-
-4. **Verificar modelos disponibles** (opcional)
-   ```bash
-   python list_models.py
-   ``` 
-
-## 🎮 Uso
-
-### Ejecutar la aplicación
-
-python src/main.py
-
-## 🌐 UI Web (React / Next.js)
-
-Se agregó una UI web profesional construida con **Next.js (React)**.
-
-### Ejecutar en local (web)
+### Ejecutar en local
 
 ```bash
 npm install
 npm run dev
 ```
 
-Luego abre `http://localhost:3000`.
+Luego abre `http://localhost:3000`. Necesita la variable de entorno `GEMINI_API_KEY` para las respuestas de IA.
 
-### Cómo se conecta con la IA
+### API
 
-La UI web llama a `POST /api/chat` (API Route de Next.js) con un JSON como:
+- `GET /api/chat`: estado y ejemplo de uso.
+- `POST /api/chat`: responde usando los datos locales y Gemini.
 
 ```json
 {
-   "message": "Hola",
-   "history": [{"role": "user", "content": "..."}, {"role": "assistant", "content": "..."}]
+  "message": "¿Qué es Ingeniería de Sistemas?",
+  "history": [{"role": "user", "content": "..."}, {"role": "assistant", "content": "..."}]
 }
 ```
 
-## ▲ Despliegue en Vercel
-
-Este proyecto original es una app de escritorio (CustomTkinter). Vercel no puede ejecutar una GUI de escritorio, así que para desplegarlo se agregó una **UI web (Next.js/React)** y un endpoint de chat en `/api/chat`.
-
-### Endpoint
-
-- `GET /api/chat` → estado y ejemplo
-- `POST /api/chat` → responde usando datos locales + Gemini
-
-Body ejemplo:
-
-```json
-{ "message": "¿Qué es Ingeniería de Sistemas?", "history": [] }
+```bash
+curl -X POST https://inge-chat-bot360-nexts.vercel.app/api/chat \
+  -H "Content-Type: application/json" \
+  -d "{\"message\":\"Hola\",\"history\":[]}"
 ```
 
-### Configuración en Vercel
+### Despliegue en Vercel
 
 1. Importa el repositorio en Vercel.
-2. En **Project Settings → Environment Variables**, agrega:
-    - `GEMINI_API_KEY` = tu clave
-   - (Opcional) `GEMINI_MODEL` = `models/gemini-flash-latest`
-3. Deploy.
+2. En **Project Settings → Environment Variables**, agrega `GEMINI_API_KEY` y, si quieres otro modelo, `GEMINI_MODEL` (por defecto `models/gemini-flash-latest`).
+3. Despliega.
 
-### Probar en producción
+## Edición de escritorio
+
+| Inicio | Modo oscuro |
+|---|---|
+| ![Pantalla de inicio con la oferta académica](docs/images/inicio.png) | ![Ficha de una carrera en modo oscuro](docs/images/modo-oscuro.png) |
+
+### Requisitos
+
+- Python 3.10 o superior (con Tkinter, incluido en el instalador oficial).
+- Opcional: una clave de la API de Gemini, gratuita en [Google AI Studio](https://aistudio.google.com/apikey).
+
+### Instalación
 
 ```bash
-curl -X POST https://<tu-app>.vercel.app/api/chat \
-   -H "Content-Type: application/json" \
-   -d "{\"message\":\"Hola\",\"history\":[] }"
+git clone https://github.com/D13G0ARJ/IngeChatBot360.git
+cd IngeChatBot360
+
+python -m venv .venv
+.venv\Scripts\activate        # En Linux o macOS: source .venv/bin/activate
+
+pip install -r requirements.txt
 ```
 
+Configura la IA (opcional): copia `.env.example` como `.env` y escribe tu clave.
 
+```env
+GEMINI_API_KEY=tu_clave
+```
 
+| Variable | Valor por defecto | Para qué sirve |
+|---|---|---|
+| `GEMINI_API_KEY` | vacío | Activa las respuestas de IA. Sin ella se usan solo los datos locales. |
+| `GEMINI_MODEL` | `gemini-flash-latest` | Modelo de Gemini a consultar. |
+| `GEMINI_TIMEOUT_SECONDS` | `30` | Tiempo máximo de espera por respuesta. |
+| `INGECHAT_LOG_LEVEL` | `INFO` | Nivel de detalle del registro (`DEBUG`, `INFO`, `WARNING`). |
 
-### Funcionalidades de la Interfaz
+### Uso
 
-#### Controles Principales
-- **Campo de texto**: Para escribir mensajes al chatbot
-- **Botón Enviar**: Envía el mensaje (también con Enter)
-- **Botón Reiniciar Chat**: Inicia una nueva sesión 
-- **Switch Modo Oscuro/Claro**: Cambia el tema visual 
+```bash
+python -m src
+```
 
-#### Botones de Respuesta Rápida
-El sistema incluye botones contextuales que aparecen automáticamente para facilitar la navegación:
-- Después del mensaje de bienvenida: opciones de carreras y requisitos
-- Para carreras específicas: pensum, perfil del egresado, salidas profesionales 
+La columna izquierda mantiene a la vista las carreras y las dudas de admisión; al elegir una, la respuesta aparece a la derecha con sus siguientes pasos sugeridos. También puedes escribir cualquier pregunta, por ejemplo:
 
-### Ejemplos de Consultas
+- «Pensum de Sistemas»
+- «¿En qué puede trabajar un ingeniero mecánico?»
+- «¿Hay becas?»
+- «¿Y cuánto dura?» (usa la carrera de la que venías hablando)
 
-- "¿Qué es Ingeniería de Sistemas?"
-- "Cuéntame sobre el plan de estudios de Mecánica"
-- "¿Cuáles son las salidas profesionales de Telecomunicaciones?"
-- "¿Cuál es la duración de Ingeniería Eléctrica?"
-- "¿Cuáles son los requisitos de inscripción?"
+| Acción | Cómo |
+|---|---|
+| Enviar | `Enter` |
+| Conversación nueva | `Ctrl+N` o el botón «Nueva conversación» |
+| Modo oscuro | `Ctrl+D` o el interruptor |
+| Copiar una respuesta | Clic derecho sobre ella |
 
-## 🧠 Lógica de Funcionamiento
+El indicador de la columna izquierda muestra el estado de la IA. Si dice «IA no disponible», revisa la clave en `.env`: la aplicación explica el motivo en la propia respuesta (clave rechazada, límite de consultas, sin conexión).
 
-### Procesamiento de Mensajes
-El chatbot utiliza un sistema de priorización inteligente:
+Para ver qué modelos admite tu clave:
 
-1. **Búsqueda en FAQs locales**: Respuestas rápidas para preguntas frecuentes 
-2. **Información de carreras**: Búsqueda por palabras clave específicas 
-3. **Información institucional**: Datos generales de la UNEFA 
-4. **Consulta a Gemini**: Para preguntas no cubiertas localmente 
+```bash
+python -m scripts.list_models
+```
 
-### Palabras Clave Reconocidas
-El sistema reconoce automáticamente términos relacionados con:
-- Nombres de carreras: "sistemas", "mecanica", "telecomunicaciones", "electrica"
-- Consultas específicas: "plan de estudio", "pensum", "perfil", "salidas profesionales", "duracion"
-- Información institucional: "contacto", "mision", "vision", "ubicacion" 
+## Arquitectura
 
-## 📊 Limitaciones Actuales
+Esta sección describe la edición de escritorio (`src/`). La edición web vive en `app/` y es independiente del código Python.
 
-- **Alcance específico**: Centrado únicamente en las cuatro carreras de ingeniería de la UNEFA
-- **Sin funcionalidades transaccionales**: No permite inscripciones directas o pagos
-- **Interacción estructurada**: Basada en patrones predefinidos, aunque busca naturalidad 
+El proyecto se divide en tres capas. Las dependencias van en una sola dirección: la interfaz conoce al núcleo, y el núcleo no conoce ni a la interfaz ni al proveedor de IA concreto.
 
-## 🔮 Futuras Mejoras
+```
+src/
+├── main.py                  Punto de entrada: compone las dependencias
+├── config.py                Configuración leída de variables de entorno
+├── logging_config.py        Registro centralizado
+├── core/                    Dominio (sin interfaz ni red)
+│   ├── models.py            BotReply, RecordSection, ReplySource
+│   ├── text.py              Normalización, palabras clave, limpieza de Markdown
+│   ├── knowledge_base.py    Carga y tipado de los JSON de data/
+│   ├── local_responder.py   Reglas: carreras, temas, FAQs, institución
+│   └── chatbot.py           ChatbotService: local primero, IA como respaldo
+├── services/                Integraciones externas
+│   ├── ai_client.py         Contrato AIClient y AIClientError
+│   └── gemini_client.py     Implementación con el SDK google-genai
+└── gui/                     Interfaz de escritorio (CustomTkinter)
+    ├── app.py               ChatWindow: une los componentes con el servicio
+    ├── theme.py             Sistema de diseño: colores, tipografía, medidas
+    ├── assets.py            Logo, avatares e iconos
+    └── widgets/             Franja lateral, expediente, tabla, campo de escritura
+app/                         Edición web (Next.js): páginas y endpoint /api/chat
+data/                        Base de conocimiento (carreras, FAQs, institución)
+assets/images/               Escudo y avatares
+tests/                       Pruebas automáticas (pytest)
+scripts/list_models.py       Utilidad para listar modelos de Gemini
+docs/images/                 Capturas usadas en este README
+PRODUCT.md                   Contexto de producto: usuarios, propósito, compromisos de marca
+DESIGN.md                    Sistema de diseño de la interfaz
+```
 
-### Recomendaciones de Desarrollo
-- **Sistema de mantenimiento**: Plan de actualización periódica del contenido
-- **Gestión dinámica**: Sistema similar a QR dinámicos para contenido
-- **Funcionalidades avanzadas**: 
-  - FAQs mejorados
-  - Enlaces a recursos universitarios
-  - Sistema de citas con orientadores
-- **Integración institucional**: Conexión con líneas de investigación de la UNEFA 
+### Cómo se responde un mensaje
 
-## 📝 Logging y Depuración
+1. **Carrera y tema** en el mismo mensaje (por ejemplo, «pensum de Sistemas»): respuesta local estructurada.
+2. **Pregunta frecuente**: por sus `palabras_clave` o por varias coincidencias ponderadas, sin distinguir acentos ni plurales.
+3. **Carrera a secas**: ficha resumida de la carrera.
+4. **Información institucional**: misión, visión, nombre y ubicación.
+5. **Seguimiento**: un tema sin carrera usa la carrera de la conversación, o pregunta cuál.
+6. **IA**: todo lo demás se envía a Gemini junto con los datos locales como contexto verificado.
 
-El sistema incluye logging detallado para monitoreo:
-- Registro de respuestas obtenidas de datos locales vs. Gemini
-- Seguimiento de errores en la comunicación con la API
-- Información sobre la carga de datos al inicializar 
+La regla que gobierna los pasos 1 a 5: si después de reconocer la carrera y el tema sobran palabras con significado («¿puedo trabajar mientras estudio Mecánica?»), el mensaje no se da por entendido y pasa a la IA.
 
-## 🤝 Contribución
+Si la IA falla o no está configurada, el usuario recibe una explicación clara y la mejor respuesta local posible. La interfaz calcula las respuestas en un hilo aparte y las recibe por una cola, de modo que la ventana nunca se congela.
 
-### Cómo Contribuir
-1. Fork del repositorio
-2. Crear una rama para la nueva característica
-3. Realizar cambios y pruebas
-4. Enviar Pull Request con descripción detallada
+## Base de conocimiento
 
-### Áreas de Mejora
-- Expansión de la base de datos de carreras
-- Mejoras en la interfaz de usuario
-- Optimización del procesamiento de lenguaje natural
-- Integración con sistemas universitarios adicionales
+Las dos ediciones leen los mismos archivos de `data/`, así que una corrección sirve para ambas. No hace falta tocar el código:
 
-## 📄 Licencia
+- **Carreras**: edita o agrega `data/carreras/ingenieria_<nombre>.json`. En la edición de escritorio, una carrera nueva aparece sola en el índice.
+- **Preguntas frecuentes**: agrega entradas a `data/faqs.json`. En `palabras_clave` van las palabras que por sí solas identifican la pregunta (por ejemplo, `becas`).
+- **Institución**: edita `data/unefa_info.json`.
 
-Este proyecto es desarrollado para la UNEFA Núcleo Miranda, Sede Los Teques, como parte de las iniciativas de modernización tecnológica educativa.
+Estado actual de los datos, que conviene revisar con la coordinación:
 
-## 👨‍💻 Autor
+- Mecánica, Telecomunicaciones y Eléctrica son resúmenes estimados; la aplicación los rotula como «Resumen estimado, sin verificar».
+- El pensum de Sistemas cargado lista 9 semestres y 216 UC, pero la carrera declara 10 semestres y 224 UC. La aplicación muestra ambas cifras y lo advierte en la nota al pie en lugar de ocultarlo.
+- `data/training_data.json` contiene ejemplos de preguntas y respuestas de referencia; la aplicación no lo usa.
 
-  - **Diego Rodriguez** - [D13G0ARJ](https://github.com/D13G0ARJ)
+El sistema de diseño de la interfaz está descrito en `DESIGN.md` y el contexto de producto en `PRODUCT.md`.
 
-## 👥 Créditos
+## Desarrollo
 
-Desarrollado para la **Universidad Nacional Experimental Politécnica de la Fuerza Armada Bolivariana (UNEFA)**, Núcleo Miranda, Sede Los Teques, como parte del proyecto de modernización de la gestión educativa y orientación estudiantil.
+```bash
+pip install -r requirements-dev.txt
 
----
+python -m pytest          # Pruebas (incluye la interfaz real si hay entorno gráfico)
+python -m ruff check .    # Análisis estático
+python -m ruff format .   # Formato
+```
 
-**IngeChat 360°** - *Revolucionando la orientación académica en ingeniería* 🚀
+Las pruebas no llaman a la API de Gemini: usan un cliente simulado. Cubren el enrutado de mensajes (incluidas decenas de preguntas que deben dejarse a la IA), la carga tolerante de los datos, el cliente de Gemini y la ventana real recorriendo una conversación.
 
-## Notes
+Para añadir otro proveedor de IA basta con implementar el contrato `AIClient` de `src/services/ai_client.py` (`send` y `reset`) y pasarlo a `ChatbotService`.
 
-Este README ha sido generado basándose en el análisis completo del código fuente del chatbot. El proyecto muestra una arquitectura bien estructurada que combina datos locales con inteligencia artificial para proporcionar respuestas precisas y contextuales sobre las carreras de ingeniería de la UNEFA. La aplicación utiliza una interfaz moderna con CustomTkinter y está diseñada con un enfoque modular que facilita el mantenimiento y las futuras expansiones.
+## Limitaciones
+
+- Solo cubre las cuatro carreras de Ingeniería de la sede.
+- Es orientativo: no inscribe, no cobra y no sustituye a los canales oficiales.
+- No tiene teléfonos, correos, costos ni fechas oficiales, y está instruido para no inventarlos.
+
+## Autor
+
+**Diego Rodriguez** - [D13G0ARJ](https://github.com/D13G0ARJ)
+
+Desarrollado para la Universidad Nacional Experimental Politécnica de la Fuerza Armada Bolivariana (UNEFA), Núcleo Miranda, Sede Los Teques.

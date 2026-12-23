@@ -1,23 +1,41 @@
-# Ignorar la carpeta del entorno virtual de Python
+# Entornos virtuales
 venv/
+.venv/
 
-# Ignorar el archivo de variables de entorno
+# Secretos y configuración local
 .env
 *.env
 .env.*
 !.env.example
 
-# Python cache
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+build/
+dist/
 
 # Node / Next.js
 node_modules/
 .next/
 out/
-
-# npm lockfile (optional)
 package-lock.json
 
 # Vercel
 .vercel/
+
+# Herramientas
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Capturas de trabajo de la revisión de diseño
+.impeccable/review/
