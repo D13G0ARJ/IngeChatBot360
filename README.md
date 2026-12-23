@@ -1,7 +1,14 @@
-
-
-
 # IngeChat 360° - UNEFA 🤖
+
+**[▶ Probar la demo en vivo](https://inge-chat-bot360-nexts.vercel.app)**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+![IngeChat 360° respondiendo en el navegador](docs/captura.png)
+
+> Asistente que orienta a estudiantes sobre las carreras de Ingeniería. Responde primero desde una base de conocimiento local y solo recurre a Google Gemini cuando la consulta es compleja, lo que reduce el costo y el tiempo de respuesta.
 
 ## 📋 Descripción
 
