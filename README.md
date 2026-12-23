@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="IngeChat 360°: orientación universitaria con IA" width="100%">
+
+</div>
+
 # IngeChat 360° - UNEFA 🤖
 
 **[▶ Probar la demo en vivo](https://inge-chat-bot360-nexts.vercel.app)**
