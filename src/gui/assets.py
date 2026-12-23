@@ -14,7 +14,6 @@ logger = logging.getLogger(__name__)
 
 _SUPERSAMPLE = 4  # Se dibuja a mayor resolución y se reduce para suavizar bordes.
 _PORTRAIT_HEAD_RATIO = 0.74
-_AVATAR_BACKGROUND = "#DCE8FB"
 
 
 class Assets:
@@ -24,7 +23,6 @@ class Assets:
         self._images_dir = images_dir
         self.logo = self._load_logo("logo_unefa.png", height=52)
         self.bot_avatar = self._load_avatar("bot_avatar.png", fallback_letter="I", crop_top=True)
-        self.user_avatar = self._load_avatar("user_avatar.jpg", fallback_letter="T")
         self.send_icon = _to_ctk(_draw_send_icon(72), 16)
 
     def window_icon(self) -> Image.Image | None:
@@ -75,7 +73,7 @@ def _circular(image: Image.Image) -> Image.Image:
     size = image.size
     mask = Image.new("L", size, 0)
     ImageDraw.Draw(mask).ellipse((0, 0, size[0] - 1, size[1] - 1), fill=255)
-    background = Image.new("RGBA", size, _AVATAR_BACKGROUND)
+    background = Image.new("RGBA", size, theme.AVATAR_GROUND)
     background.alpha_composite(image)
     background.putalpha(mask)
     return background

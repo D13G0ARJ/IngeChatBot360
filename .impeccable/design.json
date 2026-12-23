@@ -1,0 +1,854 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T14:52:50+00:00",
+  "title": "Design System: IngeChat 360°",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Azul UNEFA",
+        "canonical": "#1554BE",
+        "tonalRamp": [
+          "oklch(15.0% 0.178 261)",
+          "oklch(26.4% 0.178 261)",
+          "oklch(37.9% 0.178 261)",
+          "oklch(49.3% 0.178 261)",
+          "oklch(60.7% 0.178 261)",
+          "oklch(72.1% 0.178 261)",
+          "oklch(83.6% 0.178 261)",
+          "oklch(95.0% 0.178 261)"
+        ]
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Azul UNEFA (modo oscuro)",
+        "canonical": "#2A6DDC",
+        "tonalRamp": [
+          "oklch(15.0% 0.183 260)",
+          "oklch(26.4% 0.183 260)",
+          "oklch(37.9% 0.183 260)",
+          "oklch(49.3% 0.183 260)",
+          "oklch(60.7% 0.183 260)",
+          "oklch(72.1% 0.183 260)",
+          "oklch(83.6% 0.183 260)",
+          "oklch(95.0% 0.183 260)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Azul UNEFA, hover",
+        "canonical": "#10449C",
+        "tonalRamp": [
+          "oklch(15.0% 0.153 261)",
+          "oklch(26.4% 0.153 261)",
+          "oklch(37.9% 0.153 261)",
+          "oklch(49.3% 0.153 261)",
+          "oklch(60.7% 0.153 261)",
+          "oklch(72.1% 0.153 261)",
+          "oklch(83.6% 0.153 261)",
+          "oklch(95.0% 0.153 261)"
+        ]
+      },
+      "accent-hover-dark": {
+        "role": "primary",
+        "displayName": "Azul UNEFA, hover (modo oscuro)",
+        "canonical": "#3D7DE8",
+        "tonalRamp": [
+          "oklch(15.0% 0.175 260)",
+          "oklch(26.4% 0.175 260)",
+          "oklch(37.9% 0.175 260)",
+          "oklch(49.3% 0.175 260)",
+          "oklch(60.7% 0.175 260)",
+          "oklch(72.1% 0.175 260)",
+          "oklch(83.6% 0.175 260)",
+          "oklch(95.0% 0.175 260)"
+        ]
+      },
+      "accent-text": {
+        "role": "primary",
+        "displayName": "Azul UNEFA como texto",
+        "canonical": "#1554BE",
+        "tonalRamp": [
+          "oklch(15.0% 0.178 261)",
+          "oklch(26.4% 0.178 261)",
+          "oklch(37.9% 0.178 261)",
+          "oklch(49.3% 0.178 261)",
+          "oklch(60.7% 0.178 261)",
+          "oklch(72.1% 0.178 261)",
+          "oklch(83.6% 0.178 261)",
+          "oklch(95.0% 0.178 261)"
+        ]
+      },
+      "accent-text-dark": {
+        "role": "primary",
+        "displayName": "Azul UNEFA como texto (modo oscuro)",
+        "canonical": "#8DB8FF",
+        "tonalRamp": [
+          "oklch(15.0% 0.112 260)",
+          "oklch(26.4% 0.112 260)",
+          "oklch(37.9% 0.112 260)",
+          "oklch(49.3% 0.112 260)",
+          "oklch(60.7% 0.112 260)",
+          "oklch(72.1% 0.112 260)",
+          "oklch(83.6% 0.112 260)",
+          "oklch(95.0% 0.112 260)"
+        ]
+      },
+      "on-accent": {
+        "role": "neutral",
+        "displayName": "Sobre acento",
+        "canonical": "#FBFCFE",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 265)",
+          "oklch(26.4% 0.000 265)",
+          "oklch(37.9% 0.000 265)",
+          "oklch(49.3% 0.000 265)",
+          "oklch(60.7% 0.000 265)",
+          "oklch(72.1% 0.000 265)",
+          "oklch(83.6% 0.000 265)",
+          "oklch(95.0% 0.000 265)"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Azul marino institucional",
+        "canonical": "#0B2E5F",
+        "tonalRamp": [
+          "oklch(15.0% 0.096 258)",
+          "oklch(26.4% 0.096 258)",
+          "oklch(37.9% 0.096 258)",
+          "oklch(49.3% 0.096 258)",
+          "oklch(60.7% 0.096 258)",
+          "oklch(72.1% 0.096 258)",
+          "oklch(83.6% 0.096 258)",
+          "oklch(95.0% 0.096 258)"
+        ]
+      },
+      "rail-dark": {
+        "role": "neutral",
+        "displayName": "Azul marino institucional (modo oscuro)",
+        "canonical": "#0C2547",
+        "tonalRamp": [
+          "oklch(15.0% 0.071 257)",
+          "oklch(26.4% 0.071 257)",
+          "oklch(37.9% 0.071 257)",
+          "oklch(49.3% 0.071 257)",
+          "oklch(60.7% 0.071 257)",
+          "oklch(72.1% 0.071 257)",
+          "oklch(83.6% 0.071 257)",
+          "oklch(95.0% 0.071 257)"
+        ]
+      },
+      "rail-hover": {
+        "role": "neutral",
+        "displayName": "Franja, hover",
+        "canonical": "#123B76",
+        "tonalRamp": [
+          "oklch(15.0% 0.111 258)",
+          "oklch(26.4% 0.111 258)",
+          "oklch(37.9% 0.111 258)",
+          "oklch(49.3% 0.111 258)",
+          "oklch(60.7% 0.111 258)",
+          "oklch(72.1% 0.111 258)",
+          "oklch(83.6% 0.111 258)",
+          "oklch(95.0% 0.111 258)"
+        ]
+      },
+      "rail-hover-dark": {
+        "role": "neutral",
+        "displayName": "Franja, hover (modo oscuro)",
+        "canonical": "#13315C",
+        "tonalRamp": [
+          "oklch(15.0% 0.085 258)",
+          "oklch(26.4% 0.085 258)",
+          "oklch(37.9% 0.085 258)",
+          "oklch(49.3% 0.085 258)",
+          "oklch(60.7% 0.085 258)",
+          "oklch(72.1% 0.085 258)",
+          "oklch(83.6% 0.085 258)",
+          "oklch(95.0% 0.085 258)"
+        ]
+      },
+      "rail-selected": {
+        "role": "neutral",
+        "displayName": "Franja, seleccionado",
+        "canonical": "#1A4A91",
+        "tonalRamp": [
+          "oklch(15.0% 0.128 259)",
+          "oklch(26.4% 0.128 259)",
+          "oklch(37.9% 0.128 259)",
+          "oklch(49.3% 0.128 259)",
+          "oklch(60.7% 0.128 259)",
+          "oklch(72.1% 0.128 259)",
+          "oklch(83.6% 0.128 259)",
+          "oklch(95.0% 0.128 259)"
+        ]
+      },
+      "rail-selected-dark": {
+        "role": "neutral",
+        "displayName": "Franja, seleccionado (modo oscuro)",
+        "canonical": "#1A3F74",
+        "tonalRamp": [
+          "oklch(15.0% 0.100 258)",
+          "oklch(26.4% 0.100 258)",
+          "oklch(37.9% 0.100 258)",
+          "oklch(49.3% 0.100 258)",
+          "oklch(60.7% 0.100 258)",
+          "oklch(72.1% 0.100 258)",
+          "oklch(83.6% 0.100 258)",
+          "oklch(95.0% 0.100 258)"
+        ]
+      },
+      "rail-line": {
+        "role": "neutral",
+        "displayName": "Línea de la franja",
+        "canonical": "#2A5596",
+        "tonalRamp": [
+          "oklch(15.0% 0.117 259)",
+          "oklch(26.4% 0.117 259)",
+          "oklch(37.9% 0.117 259)",
+          "oklch(49.3% 0.117 259)",
+          "oklch(60.7% 0.117 259)",
+          "oklch(72.1% 0.117 259)",
+          "oklch(83.6% 0.117 259)",
+          "oklch(95.0% 0.117 259)"
+        ]
+      },
+      "rail-line-dark": {
+        "role": "neutral",
+        "displayName": "Línea de la franja (modo oscuro)",
+        "canonical": "#234672",
+        "tonalRamp": [
+          "oklch(15.0% 0.085 255)",
+          "oklch(26.4% 0.085 255)",
+          "oklch(37.9% 0.085 255)",
+          "oklch(49.3% 0.085 255)",
+          "oklch(60.7% 0.085 255)",
+          "oklch(72.1% 0.085 255)",
+          "oklch(83.6% 0.085 255)",
+          "oklch(95.0% 0.085 255)"
+        ]
+      },
+      "rail-text": {
+        "role": "neutral",
+        "displayName": "Texto de la franja",
+        "canonical": "#F3F6FB",
+        "tonalRamp": [
+          "oklch(15.0% 0.007 261)",
+          "oklch(26.4% 0.007 261)",
+          "oklch(37.9% 0.007 261)",
+          "oklch(49.3% 0.007 261)",
+          "oklch(60.7% 0.007 261)",
+          "oklch(72.1% 0.007 261)",
+          "oklch(83.6% 0.007 261)",
+          "oklch(95.0% 0.007 261)"
+        ]
+      },
+      "rail-text-dark": {
+        "role": "neutral",
+        "displayName": "Texto de la franja (modo oscuro)",
+        "canonical": "#EAF0F8",
+        "tonalRamp": [
+          "oklch(15.0% 0.013 256)",
+          "oklch(26.4% 0.013 256)",
+          "oklch(37.9% 0.013 256)",
+          "oklch(49.3% 0.013 256)",
+          "oklch(60.7% 0.013 256)",
+          "oklch(72.1% 0.013 256)",
+          "oklch(83.6% 0.013 256)",
+          "oklch(95.0% 0.013 256)"
+        ]
+      },
+      "rail-text-muted": {
+        "role": "neutral",
+        "displayName": "Texto atenuado de la franja",
+        "canonical": "#AFC3E0",
+        "tonalRamp": [
+          "oklch(15.0% 0.047 258)",
+          "oklch(26.4% 0.047 258)",
+          "oklch(37.9% 0.047 258)",
+          "oklch(49.3% 0.047 258)",
+          "oklch(60.7% 0.047 258)",
+          "oklch(72.1% 0.047 258)",
+          "oklch(83.6% 0.047 258)",
+          "oklch(95.0% 0.047 258)"
+        ]
+      },
+      "rail-text-muted-dark": {
+        "role": "neutral",
+        "displayName": "Texto atenuado de la franja (modo oscuro)",
+        "canonical": "#9DB1CE",
+        "tonalRamp": [
+          "oklch(15.0% 0.047 258)",
+          "oklch(26.4% 0.047 258)",
+          "oklch(37.9% 0.047 258)",
+          "oklch(49.3% 0.047 258)",
+          "oklch(60.7% 0.047 258)",
+          "oklch(72.1% 0.047 258)",
+          "oklch(83.6% 0.047 258)",
+          "oklch(95.0% 0.047 258)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papel frío",
+        "canonical": "#F5F7FA",
+        "tonalRamp": [
+          "oklch(15.0% 0.005 258)",
+          "oklch(26.4% 0.005 258)",
+          "oklch(37.9% 0.005 258)",
+          "oklch(49.3% 0.005 258)",
+          "oklch(60.7% 0.005 258)",
+          "oklch(72.1% 0.005 258)",
+          "oklch(83.6% 0.005 258)",
+          "oklch(95.0% 0.005 258)"
+        ]
+      },
+      "paper-dark": {
+        "role": "neutral",
+        "displayName": "Papel frío (modo oscuro)",
+        "canonical": "#0E151F",
+        "tonalRamp": [
+          "oklch(15.0% 0.023 257)",
+          "oklch(26.4% 0.023 257)",
+          "oklch(37.9% 0.023 257)",
+          "oklch(49.3% 0.023 257)",
+          "oklch(60.7% 0.023 257)",
+          "oklch(72.1% 0.023 257)",
+          "oklch(83.6% 0.023 257)",
+          "oklch(95.0% 0.023 257)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Superficie",
+        "canonical": "#FCFDFE",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 248)",
+          "oklch(26.4% 0.000 248)",
+          "oklch(37.9% 0.000 248)",
+          "oklch(49.3% 0.000 248)",
+          "oklch(60.7% 0.000 248)",
+          "oklch(72.1% 0.000 248)",
+          "oklch(83.6% 0.000 248)",
+          "oklch(95.0% 0.000 248)"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Superficie (modo oscuro)",
+        "canonical": "#141D2A",
+        "tonalRamp": [
+          "oklch(15.0% 0.029 258)",
+          "oklch(26.4% 0.029 258)",
+          "oklch(37.9% 0.029 258)",
+          "oklch(49.3% 0.029 258)",
+          "oklch(60.7% 0.029 258)",
+          "oklch(72.1% 0.029 258)",
+          "oklch(83.6% 0.029 258)",
+          "oklch(95.0% 0.029 258)"
+        ]
+      },
+      "surface-tint": {
+        "role": "neutral",
+        "displayName": "Tinte de superficie",
+        "canonical": "#EBF0F7",
+        "tonalRamp": [
+          "oklch(15.0% 0.011 257)",
+          "oklch(26.4% 0.011 257)",
+          "oklch(37.9% 0.011 257)",
+          "oklch(49.3% 0.011 257)",
+          "oklch(60.7% 0.011 257)",
+          "oklch(72.1% 0.011 257)",
+          "oklch(83.6% 0.011 257)",
+          "oklch(95.0% 0.011 257)"
+        ]
+      },
+      "surface-tint-dark": {
+        "role": "neutral",
+        "displayName": "Tinte de superficie (modo oscuro)",
+        "canonical": "#1A2535",
+        "tonalRamp": [
+          "oklch(15.0% 0.034 258)",
+          "oklch(26.4% 0.034 258)",
+          "oklch(37.9% 0.034 258)",
+          "oklch(49.3% 0.034 258)",
+          "oklch(60.7% 0.034 258)",
+          "oklch(72.1% 0.034 258)",
+          "oklch(83.6% 0.034 258)",
+          "oklch(95.0% 0.034 258)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Línea",
+        "canonical": "#D3DBE6",
+        "tonalRamp": [
+          "oklch(15.0% 0.017 256)",
+          "oklch(26.4% 0.017 256)",
+          "oklch(37.9% 0.017 256)",
+          "oklch(49.3% 0.017 256)",
+          "oklch(60.7% 0.017 256)",
+          "oklch(72.1% 0.017 256)",
+          "oklch(83.6% 0.017 256)",
+          "oklch(95.0% 0.017 256)"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Línea (modo oscuro)",
+        "canonical": "#273548",
+        "tonalRamp": [
+          "oklch(15.0% 0.039 256)",
+          "oklch(26.4% 0.039 256)",
+          "oklch(37.9% 0.039 256)",
+          "oklch(49.3% 0.039 256)",
+          "oklch(60.7% 0.039 256)",
+          "oklch(72.1% 0.039 256)",
+          "oklch(83.6% 0.039 256)",
+          "oklch(95.0% 0.039 256)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Línea fuerte",
+        "canonical": "#77879D",
+        "tonalRamp": [
+          "oklch(15.0% 0.036 257)",
+          "oklch(26.4% 0.036 257)",
+          "oklch(37.9% 0.036 257)",
+          "oklch(49.3% 0.036 257)",
+          "oklch(60.7% 0.036 257)",
+          "oklch(72.1% 0.036 257)",
+          "oklch(83.6% 0.036 257)",
+          "oklch(95.0% 0.036 257)"
+        ]
+      },
+      "line-strong-dark": {
+        "role": "neutral",
+        "displayName": "Línea fuerte (modo oscuro)",
+        "canonical": "#5D7290",
+        "tonalRamp": [
+          "oklch(15.0% 0.047 255)",
+          "oklch(26.4% 0.047 255)",
+          "oklch(37.9% 0.047 255)",
+          "oklch(49.3% 0.047 255)",
+          "oklch(60.7% 0.047 255)",
+          "oklch(72.1% 0.047 255)",
+          "oklch(83.6% 0.047 255)",
+          "oklch(95.0% 0.047 255)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#16202E",
+        "tonalRamp": [
+          "oklch(15.0% 0.031 257)",
+          "oklch(26.4% 0.031 257)",
+          "oklch(37.9% 0.031 257)",
+          "oklch(49.3% 0.031 257)",
+          "oklch(60.7% 0.031 257)",
+          "oklch(72.1% 0.031 257)",
+          "oklch(83.6% 0.031 257)",
+          "oklch(95.0% 0.031 257)"
+        ]
+      },
+      "text-dark": {
+        "role": "neutral",
+        "displayName": "Tinta (modo oscuro)",
+        "canonical": "#E4EAF2",
+        "tonalRamp": [
+          "oklch(15.0% 0.013 256)",
+          "oklch(26.4% 0.013 256)",
+          "oklch(37.9% 0.013 256)",
+          "oklch(49.3% 0.013 256)",
+          "oklch(60.7% 0.013 256)",
+          "oklch(72.1% 0.013 256)",
+          "oklch(83.6% 0.013 256)",
+          "oklch(95.0% 0.013 256)"
+        ]
+      },
+      "text-muted": {
+        "role": "neutral",
+        "displayName": "Tinta atenuada",
+        "canonical": "#55667D",
+        "tonalRamp": [
+          "oklch(15.0% 0.042 256)",
+          "oklch(26.4% 0.042 256)",
+          "oklch(37.9% 0.042 256)",
+          "oklch(49.3% 0.042 256)",
+          "oklch(60.7% 0.042 256)",
+          "oklch(72.1% 0.042 256)",
+          "oklch(83.6% 0.042 256)",
+          "oklch(95.0% 0.042 256)"
+        ]
+      },
+      "text-muted-dark": {
+        "role": "neutral",
+        "displayName": "Tinta atenuada (modo oscuro)",
+        "canonical": "#94A4B9",
+        "tonalRamp": [
+          "oklch(15.0% 0.036 255)",
+          "oklch(26.4% 0.036 255)",
+          "oklch(37.9% 0.036 255)",
+          "oklch(49.3% 0.036 255)",
+          "oklch(60.7% 0.036 255)",
+          "oklch(72.1% 0.036 255)",
+          "oklch(83.6% 0.036 255)",
+          "oklch(95.0% 0.036 255)"
+        ]
+      },
+      "disabled": {
+        "role": "neutral",
+        "displayName": "Deshabilitado",
+        "canonical": "#B5C0CF",
+        "tonalRamp": [
+          "oklch(15.0% 0.024 256)",
+          "oklch(26.4% 0.024 256)",
+          "oklch(37.9% 0.024 256)",
+          "oklch(49.3% 0.024 256)",
+          "oklch(60.7% 0.024 256)",
+          "oklch(72.1% 0.024 256)",
+          "oklch(83.6% 0.024 256)",
+          "oklch(95.0% 0.024 256)"
+        ]
+      },
+      "disabled-dark": {
+        "role": "neutral",
+        "displayName": "Deshabilitado (modo oscuro)",
+        "canonical": "#33435A",
+        "tonalRamp": [
+          "oklch(15.0% 0.045 257)",
+          "oklch(26.4% 0.045 257)",
+          "oklch(37.9% 0.045 257)",
+          "oklch(49.3% 0.045 257)",
+          "oklch(60.7% 0.045 257)",
+          "oklch(72.1% 0.045 257)",
+          "oklch(83.6% 0.045 257)",
+          "oklch(95.0% 0.045 257)"
+        ]
+      },
+      "skeleton": {
+        "role": "neutral",
+        "displayName": "Marcador de carga",
+        "canonical": "#E1E7EF",
+        "tonalRamp": [
+          "oklch(15.0% 0.013 256)",
+          "oklch(26.4% 0.013 256)",
+          "oklch(37.9% 0.013 256)",
+          "oklch(49.3% 0.013 256)",
+          "oklch(60.7% 0.013 256)",
+          "oklch(72.1% 0.013 256)",
+          "oklch(83.6% 0.013 256)",
+          "oklch(95.0% 0.013 256)"
+        ]
+      },
+      "skeleton-dark": {
+        "role": "neutral",
+        "displayName": "Marcador de carga (modo oscuro)",
+        "canonical": "#1E2A3B",
+        "tonalRamp": [
+          "oklch(15.0% 0.036 257)",
+          "oklch(26.4% 0.036 257)",
+          "oklch(37.9% 0.036 257)",
+          "oklch(49.3% 0.036 257)",
+          "oklch(60.7% 0.036 257)",
+          "oklch(72.1% 0.036 257)",
+          "oklch(83.6% 0.036 257)",
+          "oklch(95.0% 0.036 257)"
+        ]
+      },
+      "skeleton-pulse": {
+        "role": "neutral",
+        "displayName": "Marcador de carga, pulso",
+        "canonical": "#CDD6E2",
+        "tonalRamp": [
+          "oklch(15.0% 0.019 256)",
+          "oklch(26.4% 0.019 256)",
+          "oklch(37.9% 0.019 256)",
+          "oklch(49.3% 0.019 256)",
+          "oklch(60.7% 0.019 256)",
+          "oklch(72.1% 0.019 256)",
+          "oklch(83.6% 0.019 256)",
+          "oklch(95.0% 0.019 256)"
+        ]
+      },
+      "skeleton-pulse-dark": {
+        "role": "neutral",
+        "displayName": "Marcador de carga, pulso (modo oscuro)",
+        "canonical": "#2A394E",
+        "tonalRamp": [
+          "oklch(15.0% 0.042 257)",
+          "oklch(26.4% 0.042 257)",
+          "oklch(37.9% 0.042 257)",
+          "oklch(49.3% 0.042 257)",
+          "oklch(60.7% 0.042 257)",
+          "oklch(72.1% 0.042 257)",
+          "oklch(83.6% 0.042 257)",
+          "oklch(95.0% 0.042 257)"
+        ]
+      },
+      "status-ok": {
+        "role": "neutral",
+        "displayName": "Estado: disponible",
+        "canonical": "#46C98B",
+        "tonalRamp": [
+          "oklch(15.0% 0.146 159)",
+          "oklch(26.4% 0.146 159)",
+          "oklch(37.9% 0.146 159)",
+          "oklch(49.3% 0.146 159)",
+          "oklch(60.7% 0.146 159)",
+          "oklch(72.1% 0.146 159)",
+          "oklch(83.6% 0.146 159)",
+          "oklch(95.0% 0.146 159)"
+        ]
+      },
+      "status-off": {
+        "role": "neutral",
+        "displayName": "Estado: no disponible o estimado",
+        "canonical": "#E9B04A",
+        "tonalRamp": [
+          "oklch(15.0% 0.134 79)",
+          "oklch(26.4% 0.134 79)",
+          "oklch(37.9% 0.134 79)",
+          "oklch(49.3% 0.134 79)",
+          "oklch(60.7% 0.134 79)",
+          "oklch(72.1% 0.134 79)",
+          "oklch(83.6% 0.134 79)",
+          "oklch(95.0% 0.134 79)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Solo el nombre «IngeChat 360°» en el membrete."
+      },
+      "context-title": {
+        "displayName": "Título de contexto",
+        "purpose": "Carrera activa en la franja de contexto."
+      },
+      "entry-title": {
+        "displayName": "Título de asiento",
+        "purpose": "Encabeza cada respuesta del asistente."
+      },
+      "body": {
+        "displayName": "Cuerpo",
+        "purpose": "Texto de respuesta, celdas de tabla, índice, nota de la persona, campo de escritura."
+      },
+      "body-strong": {
+        "displayName": "Cuerpo en negrita",
+        "purpose": "Carrera seleccionada en el índice y «Nueva conversación»."
+      },
+      "label": {
+        "displayName": "Etiqueta",
+        "purpose": "Origen del asiento, sede, estado de la IA, detalle de contexto, nota al pie."
+      },
+      "label-strong": {
+        "displayName": "Etiqueta en negrita",
+        "purpose": "Título y subtotal de bloque de tabla; rótulo de los botones de siguiente paso."
+      },
+      "micro": {
+        "displayName": "Micro",
+        "purpose": "Aviso bajo el campo de escritura."
+      },
+      "micro-strong": {
+        "displayName": "Micro en negrita",
+        "purpose": "Rótulos de grupo del índice y cabeceras de columna de la tabla."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "entry-slide-in",
+        "value": "18px en 6 pasos de 16 ms",
+        "purpose": "Entrada de cada asiento del expediente; única animación de entrada."
+      },
+      {
+        "name": "skeleton-pulse",
+        "value": "420 ms por barra",
+        "purpose": "Pulso del marcador de carga mientras llega la respuesta."
+      },
+      {
+        "name": "quick-replies-delay",
+        "value": "220 ms",
+        "purpose": "Espera antes de mostrar los botones de siguiente paso tras una respuesta."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "window-min",
+        "value": "900px x 640px"
+      },
+      {
+        "name": "window-default",
+        "value": "1080px x 760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Elemento del índice",
+      "kind": "nav",
+      "refersTo": "rail-item",
+      "description": "Carrera o atajo en la franja institucional; el seleccionado refleja la carrera de la conversación.",
+      "html": "<nav class=\"ds-rail\"><span class=\"ds-rail-group\">Carreras</span><button class=\"ds-rail-item ds-rail-item-selected\">Ingeniería de Sistemas</button><button class=\"ds-rail-item\">Ingeniería Mecánica</button><button class=\"ds-rail-item\">Ingeniería Eléctrica</button></nav>",
+      "css": ".ds-rail { background: #0B2E5F; width: 236px; padding: 18px 10px; display: flex; flex-direction: column; gap: 2px; font-family: 'Segoe UI', 'SF Pro Text', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; } .ds-rail-group { color: #AFC3E0; font-size: 11px; font-weight: 700; padding: 0 10px 6px; } .ds-rail-item { height: 36px; padding: 0 9px; text-align: left; background: transparent; color: #F3F6FB; font: 400 13px 'Segoe UI', 'SF Pro Text', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; border: none; border-radius: 8px; cursor: pointer; } .ds-rail-item:hover { background: #123B76; } .ds-rail-item-selected, .ds-rail-item-selected:hover { background: #1A4A91; font-weight: 700; }"
+    },
+    {
+      "name": "Nueva conversación",
+      "kind": "button",
+      "refersTo": "button-rail-outline",
+      "description": "Botón de contorno sobre la franja; reinicia la conversación.",
+      "html": "<div class=\"ds-rail-ground\"><button class=\"ds-btn-rail-outline\">Nueva conversación</button></div>",
+      "css": ".ds-rail-ground { background: #0B2E5F; padding: 20px; width: 236px; } .ds-btn-rail-outline { width: 100%; height: 38px; background: transparent; color: #F3F6FB; font: 700 13px 'Segoe UI', 'SF Pro Text', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; border: 1px solid #AFC3E0; border-radius: 8px; cursor: pointer; } .ds-btn-rail-outline:hover { background: #123B76; }"
+    },
+    {
+      "name": "Estado de la IA",
+      "kind": "custom",
+      "refersTo": "status-dot",
+      "description": "Punto dibujado de 8 px más texto; solo informa un estado real.",
+      "html": "<div class=\"ds-status\"><span class=\"ds-status-dot\"></span>IA disponible</div>",
+      "css": ".ds-status { background: #0B2E5F; color: #AFC3E0; font: 400 12px 'Segoe UI', 'SF Pro Text', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; padding: 14px 20px; display: flex; align-items: center; gap: 8px; width: 236px; } .ds-status-dot { width: 8px; height: 8px; border-radius: 50%; background: #46C98B; }"
+    },
+    {
+      "name": "Campo de escritura con enviar",
+      "kind": "input",
+      "refersTo": "composer-field",
+      "description": "Campo con contorno fuerte; el borde pasa al acento con el foco. Enviar es la acción principal.",
+      "html": "<div class=\"ds-composer\"><input class=\"ds-composer-input\" placeholder=\"Escribe tu pregunta\"><button class=\"ds-btn-send\" aria-label=\"Enviar\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 100 100\"><path fill=\"#FBFCFE\" d=\"M8 12 94 50 8 88 26 54H60V46H26Z\"/></svg></button></div>",
+      "css": ".ds-composer { display: flex; align-items: center; gap: 6px; padding: 6px 6px 6px 10px; background: #FCFDFE; border: 1px solid #77879D; border-radius: 8px; } .ds-composer:focus-within { border-color: #1554BE; } .ds-composer-input { flex: 1; height: 36px; border: none; outline: none; background: transparent; color: #16202E; font: 400 13px 'Segoe UI', 'SF Pro Text', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; } .ds-composer-input::placeholder { color: #55667D; } .ds-btn-send { width: 36px; height: 36px; display: grid; place-items: center; background: #1554BE; border: none; border-radius: 6px; cursor: pointer; } .ds-btn-send:hover { background: #10449C; } .ds-btn-send:disabled { background: #B5C0CF; cursor: default; }"
+    },
+    {
+      "name": "Botón de siguiente paso",
+      "kind": "button",
+      "refersTo": "quick-reply",
+      "description": "Botón de contorno bajo el último asiento; propone la siguiente consulta.",
+      "html": "<div class=\"ds-quick-row\"><button class=\"ds-quick-reply\">Pensum</button><button class=\"ds-quick-reply\">Perfil del egresado</button><button class=\"ds-quick-reply\">Salidas profesionales</button></div>",
+      "css": ".ds-quick-row { display: flex; flex-wrap: wrap; gap: 8px; } .ds-quick-reply { height: 32px; padding: 0 14px; background: #FCFDFE; color: #1554BE; font: 700 12px 'Segoe UI', 'SF Pro Text', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; border: 1px solid #77879D; border-radius: 8px; cursor: pointer; } .ds-quick-reply:hover { background: #EBF0F7; }"
+    },
+    {
+      "name": "Nota de la persona",
+      "kind": "card",
+      "refersTo": "user-entry",
+      "description": "Mensaje de la persona: nota neutra alineada a la derecha, nunca burbuja de acento.",
+      "html": "<div class=\"ds-user-row\"><div class=\"ds-user-entry\">Ingeniería Mecánica</div></div>",
+      "css": ".ds-user-row { display: flex; justify-content: flex-end; background: #F5F7FA; padding: 12px; } .ds-user-entry { max-width: 78%; padding: 8px 14px; background: #EBF0F7; color: #16202E; font: 400 13px 'Segoe UI', 'SF Pro Text', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; border: 1px solid #D3DBE6; border-radius: 8px; }"
+    },
+    {
+      "name": "Cabecera de asiento con origen",
+      "kind": "custom",
+      "refersTo": "avatar",
+      "description": "Título del asiento y origen declarado en la misma línea; el punto marca los orígenes no predeterminados.",
+      "html": "<div class=\"ds-entry-head\"><span class=\"ds-entry-title\">Ingeniería Mecánica</span><span class=\"ds-entry-origin\"><span class=\"ds-entry-dot\"></span>Resumen estimado, sin verificar</span></div>",
+      "css": ".ds-entry-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; background: #F5F7FA; padding: 12px; font-family: 'Segoe UI', 'SF Pro Text', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; } .ds-entry-title { color: #16202E; font-size: 15px; font-weight: 700; } .ds-entry-origin { display: inline-flex; align-items: center; gap: 7px; color: #55667D; font-size: 12px; padding-top: 2px; white-space: nowrap; } .ds-entry-dot { width: 8px; height: 8px; border-radius: 50%; background: #E9B04A; }"
+    },
+    {
+      "name": "Tabla de expediente",
+      "kind": "custom",
+      "refersTo": "record-table",
+      "description": "Columnas fijas de código, descripción y valor; cabecera, subtotal por bloque y total de cierre.",
+      "html": "<div class=\"ds-record\"><div class=\"ds-record-head\"><span class=\"ds-record-code\">Código</span><span class=\"ds-record-label\">Asignatura</span><span>UC</span></div><div class=\"ds-record-block\"><div class=\"ds-record-title\"><span>1° semestre</span><span>7 UC</span></div><div class=\"ds-record-row\"><span class=\"ds-record-code\">MAT-21215</span><span class=\"ds-record-label\">Matemática I</span><span>5</span></div><div class=\"ds-record-row\"><span class=\"ds-record-code\">MAT-21212</span><span class=\"ds-record-label\">Dibujo</span><span>2</span></div></div><div class=\"ds-record-block\"><div class=\"ds-record-title ds-record-total\"><span>Total listado</span><span>7 UC</span></div></div></div>",
+      "css": ".ds-record { background: #FCFDFE; border: 1px solid #D3DBE6; border-radius: 8px; color: #16202E; font: 400 13px 'Segoe UI', 'SF Pro Text', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; } .ds-record-head { display: flex; gap: 18px; padding: 10px 14px 8px; color: #55667D; font-size: 11px; font-weight: 700; } .ds-record-block { border-top: 1px solid #D3DBE6; padding: 10px 14px; } .ds-record-title { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; padding-bottom: 2px; } .ds-record-total { padding-bottom: 0; } .ds-record-row { display: flex; gap: 18px; line-height: 17px; } .ds-record-code { width: 68px; flex: none; } .ds-record-label { flex: 1; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Expediente académico",
+    "overview": "La ventana se lee como el expediente oficial de notas de la UNEFA y no como una aplicación de mensajería. Una franja institucional azul marino fija a la izquierda hace de membrete (escudo, nombre, sede) y de índice; a la derecha, sobre papel frío casi blanco, cada respuesta es un asiento del expediente con título, origen declarado y, cuando hay cifras, una tabla de columnas fijas.\n\nLa densidad es de documento de trabajo: texto de 13 px, tablas compactas, separación por líneas de 1 px. No hay sombras, desenfoque, degradados ni opacidad, porque el toolkit no los ofrece y el mundo no los necesita. El azul UNEFA aparece solo donde se puede actuar o donde algo está seleccionado; el resto es neutro frío.\n\nCompromisos de marca obligatorios: el azul institucional de la UNEFA, el escudo (`assets/images/logo_unefa.png`), la mascota robot como avatar del asistente (`assets/images/bot_avatar.png`) y el nombre «IngeChat 360°». La interfaz está en español.",
+    "keyCharacteristics": [
+      "Franja institucional fija de 236 px con membrete e índice de carreras siempre visible.",
+      "Asientos con origen declarado: toda respuesta dice de dónde sale.",
+      "Tabla de expediente con columnas fijas: código, descripción, valor.",
+      "Un solo acento (azul UNEFA) reservado a acciones, selección y estado.",
+      "Líneas de 1 px en lugar de sombras; un radio de 8 px para superficies y controles.",
+      "Modo claro y modo oscuro por pares de color."
+    ],
+    "rules": [
+      {
+        "name": "La regla del acento reservado",
+        "body": "El azul UNEFA se usa solo en acciones, selección y estado. Si un elemento no se puede pulsar, no está seleccionado y no informa un estado, no lleva azul.",
+        "section": "colors"
+      },
+      {
+        "name": "La regla de la nota neutra",
+        "body": "El mensaje de la persona es una nota de `surface-tint` con borde `line`, alineada a la derecha. Nunca es una burbuja de acento.",
+        "section": "colors"
+      },
+      {
+        "name": "La regla del estado real",
+        "body": "`status-ok` y `status-off` solo acompañan un estado verdadero del sistema (IA disponible o no, dato estimado, respuesta de respaldo). No se usan como decoración ni como categoría.",
+        "section": "colors"
+      },
+      {
+        "name": "La regla del par",
+        "body": "Todo color nuevo se declara en `theme.py` como par `(claro, oscuro)`. Un literal hexadecimal dentro de un widget es un defecto.",
+        "section": "colors"
+      },
+      {
+        "name": "La regla de los seis tamaños",
+        "body": "La escala es 11, 12, 13, 15, 17 y 19 px. No se añade un tamaño intermedio; si algo no encaja, se cambia de peso o de color.",
+        "section": "typography"
+      },
+      {
+        "name": "La regla del rótulo funcional",
+        "body": "El 11 px en negrita solo nombra un grupo de filas o de elementos (un grupo del índice, las columnas de una tabla). No se coloca como antetítulo sobre un título.",
+        "section": "typography"
+      },
+      {
+        "name": "La regla del texto plano",
+        "body": "Las etiquetas de CustomTkinter no admiten negrita parcial. El énfasis se obtiene separando el contenido en etiquetas distintas (título, cuerpo, nota al pie), no con marcas dentro del texto.",
+        "section": "typography"
+      },
+      {
+        "name": "La regla de la franja fija",
+        "body": "La franja mide siempre 236 px y contiene siempre el membrete, el índice y los controles globales. El contenido cambia a su derecha; ella no.",
+        "section": "layout"
+      },
+      {
+        "name": "La regla de la medida",
+        "body": "Ningún texto de lectura supera 700 px de ancho ni baja de 420 px. Todo widget nuevo dentro del expediente implementa `set_measure` y reajusta su `wraplength`.",
+        "section": "layout"
+      },
+      {
+        "name": "La regla de la línea de 1 px",
+        "body": "Las superficies se separan con `theme.hairline(...)`, nunca con un marco suelto. Un `CTkFrame` de 1 px no dibuja nada porque el toolkit redondea el alto a par; `hairline` aplica el color también a `bg_color`, que sí ocupa el píxel.",
+        "section": "elevation"
+      },
+      {
+        "name": "La regla de las dos líneas",
+        "body": "`line` separa contenido; `line-strong` contornea lo que se pulsa o se rellena. No se usa `line-strong` para dividir secciones.",
+        "section": "elevation"
+      },
+      {
+        "name": "La regla del indicador dibujado",
+        "body": "Los indicadores de estado y los iconos se dibujan (`theme.dot`, Pillow). No se usan caracteres de texto como icono ni como punto de estado.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Toma todo color, tamaño de letra y medida de `src/gui/theme.py`; si falta, añádelo allí como par `(claro, oscuro)`.",
+      "Usa `theme.hairline(...)` para toda línea de 1 px; fija también `bg_color` si dibujas un marco de 1 px por tu cuenta.",
+      "Usa `theme.dot(...)` para todo indicador de estado y acompáñalo siempre de un texto que diga lo mismo.",
+      "Declara el origen de toda respuesta nueva con uno de los cuatro textos de la tabla de orígenes; un origen nuevo se añade en `_origin` de `entries.py`.",
+      "Construye cada columna de una tabla como una sola etiqueta multilínea con la misma fuente, y mide el ancho de las columnas de código y de valor sobre todas las filas.",
+      "Implementa `set_measure` en todo widget que viva dentro del expediente, para que respete la columna de lectura de 420 a 700 px.",
+      "Usa el radio de 8 px (`theme.RADIUS`) en superficies y controles, y `RADIUS - 2` solo para lo anidado dentro de otro control.",
+      "Comprueba cada widget nuevo en modo claro y en modo oscuro, a 1080 x 760 y a 900 x 640.",
+      "Deja a la vista el siguiente paso tras cada asiento con botones de siguiente paso, no con texto."
+    ],
+    "donts": [
+      "No uses el azul de acento como fondo del mensaje de la persona, de un título o de un adorno.",
+      "No uses `status-ok` ni `status-off` sin un estado real detrás.",
+      "No pongas un `CTkFrame` de 1 px sin `bg_color`: no se dibuja.",
+      "No uses caracteres de texto como icono o como punto de estado.",
+      "No construyas una tabla con una etiqueta por celda ni con fuentes distintas por columna: las filas se desalinean.",
+      "No nombres un atributo de una subclase igual que un atributo interno de tkinter o CustomTkinter (por ejemplo `_options`): rompe el widget sin aviso.",
+      "No añadas sombras, degradados, transparencias ni un segundo acento.",
+      "No añadas un tamaño de letra fuera de 11, 12, 13, 15, 17 y 19 px ni una segunda familia tipográfica.",
+      "No colapses ni ocultes la franja institucional; el mínimo de ventana es 900 x 640 px.",
+      "No toques widgets desde el hilo que calcula la respuesta; el resultado vuelve por la cola y se pinta en el hilo de la interfaz.",
+      "No cambies el escudo, la mascota, el azul institucional ni el nombre «IngeChat 360°»."
+    ]
+  }
+}

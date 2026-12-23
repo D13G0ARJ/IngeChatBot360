@@ -30,7 +30,7 @@ PAPER: Color = ("#F5F7FA", "#0E151F")
 SURFACE: Color = ("#FCFDFE", "#141D2A")
 SURFACE_TINT: Color = ("#EBF0F7", "#1A2535")
 LINE: Color = ("#D3DBE6", "#273548")
-LINE_STRONG: Color = ("#8291A6", "#4D6079")  # Contorno de controles (contraste 3:1).
+LINE_STRONG: Color = ("#77879D", "#5D7290")  # Contorno de controles (contraste 3:1).
 
 # Texto.
 TEXT: Color = ("#16202E", "#E4EAF2")
@@ -42,6 +42,7 @@ ACCENT_HOVER: Color = ("#10449C", "#3D7DE8")
 ACCENT_TEXT: Color = ("#1554BE", "#8DB8FF")  # Acento usado como texto sobre el papel.
 ON_ACCENT: Color = ("#FBFCFE", "#FBFCFE")
 DISABLED: Color = ("#B5C0CF", "#33435A")
+AVATAR_GROUND = "#DCE8FB"  # Fondo del avatar, igual en ambos modos.
 SKELETON: Color = ("#E1E7EF", "#1E2A3B")
 SKELETON_PULSE: Color = ("#CDD6E2", "#2A394E")
 
