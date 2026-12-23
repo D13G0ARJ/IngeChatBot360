@@ -5,17 +5,17 @@
 
 ## 📋 Descripción
 
-**IngeChat 360°** es un chatbot inteligente especializado en proporcionar información detallada sobre las carreras de Ingeniería de la Universidad Nacional Experimental Politécnica de la Fuerza Armada Bolivariana (UNEFA), Núcleo Miranda, Sede Los Teques. [1](#0-0) 
+**IngeChat 360°** es un chatbot inteligente especializado en proporcionar información detallada sobre las carreras de Ingeniería de la Universidad Nacional Experimental Politécnica de la Fuerza Armada Bolivariana (UNEFA), Núcleo Miranda, Sede Los Teques. 
 
-El chatbot está diseñado para asistir a estudiantes actuales y futuros con consultas académicas y profesionales relacionadas con las cuatro carreras de ingeniería disponibles en la institución. [2](#0-1) 
+El chatbot está diseñado para asistir a estudiantes actuales y futuros con consultas académicas y profesionales relacionadas con las cuatro carreras de ingeniería disponibles en la institución. 
 
 ## 🎯 Misión y Visión
 
 ### Misión
-La UNEFA, a través de IngeChat 360°, busca modernizar y optimizar los procesos de divulgación de información académica y profesional, ofreciendo acceso inmediato, interactivo y personalizado a información clave sobre las carreras de Ingeniería. [3](#0-2) 
+La UNEFA, a través de IngeChat 360°, busca modernizar y optimizar los procesos de divulgación de información académica y profesional, ofreciendo acceso inmediato, interactivo y personalizado a información clave sobre las carreras de Ingeniería. 
 
 ### Visión
-IngeChat 360° posiciona a la UNEFA como una institución a la vanguardia en el uso estratégico de soluciones tecnológicas accesibles para la gestión educativa, modernizando la comunicación y orientación estudiantil. [4](#0-3) 
+IngeChat 360° posiciona a la UNEFA como una institución a la vanguardia en el uso estratégico de soluciones tecnológicas accesibles para la gestión educativa, modernizando la comunicación y orientación estudiantil. 
 
 ## 🏫 Carreras Disponibles
 
@@ -24,7 +24,7 @@ El chatbot proporciona información especializada sobre las siguientes carreras 
 - **Ingeniería de Sistemas**
 - **Ingeniería Mecánica** 
 - **Ingeniería en Telecomunicaciones**
-- **Ingeniería Eléctrica** [5](#0-4) 
+- **Ingeniería Eléctrica** 
 
 ## ✨ Características Principales
 
@@ -34,14 +34,14 @@ El chatbot proporciona información especializada sobre las siguientes carreras 
 - **Áreas de especialización** disponibles
 - **Salidas profesionales y campo laboral** detalladas
 - **Requisitos y procesos de inscripción** (guía básica)
-- **Actividades extracurriculares**: Grupos de investigación y proyectos estudiantiles [6](#0-5) 
+- **Actividades extracurriculares**: Grupos de investigación y proyectos estudiantiles 
 
 ### Capacidades Técnicas
-- **Respuestas inteligentes híbridas**: Combina datos locales con IA de Google Gemini [7](#0-6) 
-- **Interfaz gráfica moderna**: Desarrollada con CustomTkinter [8](#0-7) 
-- **Modo claro/oscuro**: Cambio dinámico de tema [9](#0-8) 
-- **Botones de respuesta rápida**: Navegación intuitiva [10](#0-9) 
-- **Indicador de escritura animado**: Retroalimentación visual [11](#0-10) 
+- **Respuestas inteligentes híbridas**: Combina datos locales con IA de Google Gemini 
+- **Interfaz gráfica moderna**: Desarrollada con CustomTkinter 
+- **Modo claro/oscuro**: Cambio dinámico de tema 
+- **Botones de respuesta rápida**: Navegación intuitiva 
+- **Indicador de escritura animado**: Retroalimentación visual 
 
 ## 🏗️ Arquitectura del Sistema
 
@@ -74,24 +74,24 @@ IngeChatBot360/
 ### Componentes Principales
 
 #### 1. Motor de Lógica (`ChatbotLogic`)
-Procesa los mensajes del usuario con un enfoque híbrido que prioriza los datos locales antes de consultar la IA. [12](#0-11) 
+Procesa los mensajes del usuario con un enfoque híbrido que prioriza los datos locales antes de consultar la IA. 
 
 #### 2. Gestor de Datos (`DataManager`)
-Administra la información local almacenada en archivos JSON, incluyendo carreras, FAQs e información institucional. [13](#0-12) 
+Administra la información local almacenada en archivos JSON, incluyendo carreras, FAQs e información institucional. 
 
 #### 3. API de Gemini (`GeminiAPI`)
-Integra con Google Gemini 1.5 Flash para respuestas inteligentes cuando no hay datos locales disponibles. [14](#0-13) 
+Integra con Google Gemini 1.5 Flash para respuestas inteligentes cuando no hay datos locales disponibles. 
 
 #### 4. Interfaz Gráfica (`MainWindow`)
-Proporciona una experiencia de usuario moderna y responsive con CustomTkinter. [15](#0-14) 
+Proporciona una experiencia de usuario moderna y responsive con CustomTkinter. 
 
 ## 🛠️ Tecnologías Utilizadas
 
 - **Python 3.x**: Lenguaje de programación principal
-- **CustomTkinter**: Framework para interfaz gráfica moderna [16](#0-15) 
-- **Google Generative AI (Gemini)**: Modelo de IA para respuestas inteligentes [17](#0-16) 
-- **PIL (Pillow)**: Procesamiento de imágenes [18](#0-17) 
-- **python-dotenv**: Gestión de variables de entorno [19](#0-18) 
+- **CustomTkinter**: Framework para interfaz gráfica moderna 
+- **Google Generative AI (Gemini)**: Modelo de IA para respuestas inteligentes 
+- **PIL (Pillow)**: Procesamiento de imágenes 
+- **python-dotenv**: Gestión de variables de entorno 
 - **JSON**: Almacenamiento de datos estructurados
 
 ## 🚀 Instalación y Configuración
@@ -117,12 +117,12 @@ Proporciona una experiencia de usuario moderna y responsive con CustomTkinter. [
    Crear un archivo `.env` en la raíz del proyecto:
    ```env
    GEMINI_API_KEY=tu_clave_api_aqui
-   ``` [20](#0-19) 
+   ``` 
 
 4. **Verificar modelos disponibles** (opcional)
    ```bash
    python list_models.py
-   ``` [21](#0-20) 
+   ``` 
 
 ## 🎮 Uso
 
@@ -193,13 +193,13 @@ curl -X POST https://<tu-app>.vercel.app/api/chat \
 #### Controles Principales
 - **Campo de texto**: Para escribir mensajes al chatbot
 - **Botón Enviar**: Envía el mensaje (también con Enter)
-- **Botón Reiniciar Chat**: Inicia una nueva sesión [23](#0-22) 
-- **Switch Modo Oscuro/Claro**: Cambia el tema visual [24](#0-23) 
+- **Botón Reiniciar Chat**: Inicia una nueva sesión 
+- **Switch Modo Oscuro/Claro**: Cambia el tema visual 
 
 #### Botones de Respuesta Rápida
 El sistema incluye botones contextuales que aparecen automáticamente para facilitar la navegación:
 - Después del mensaje de bienvenida: opciones de carreras y requisitos
-- Para carreras específicas: pensum, perfil del egresado, salidas profesionales [25](#0-24) 
+- Para carreras específicas: pensum, perfil del egresado, salidas profesionales 
 
 ### Ejemplos de Consultas
 
@@ -214,22 +214,22 @@ El sistema incluye botones contextuales que aparecen automáticamente para facil
 ### Procesamiento de Mensajes
 El chatbot utiliza un sistema de priorización inteligente:
 
-1. **Búsqueda en FAQs locales**: Respuestas rápidas para preguntas frecuentes [26](#0-25) 
-2. **Información de carreras**: Búsqueda por palabras clave específicas [27](#0-26) 
-3. **Información institucional**: Datos generales de la UNEFA [28](#0-27) 
-4. **Consulta a Gemini**: Para preguntas no cubiertas localmente [29](#0-28) 
+1. **Búsqueda en FAQs locales**: Respuestas rápidas para preguntas frecuentes 
+2. **Información de carreras**: Búsqueda por palabras clave específicas 
+3. **Información institucional**: Datos generales de la UNEFA 
+4. **Consulta a Gemini**: Para preguntas no cubiertas localmente 
 
 ### Palabras Clave Reconocidas
 El sistema reconoce automáticamente términos relacionados con:
 - Nombres de carreras: "sistemas", "mecanica", "telecomunicaciones", "electrica"
 - Consultas específicas: "plan de estudio", "pensum", "perfil", "salidas profesionales", "duracion"
-- Información institucional: "contacto", "mision", "vision", "ubicacion" [30](#0-29) 
+- Información institucional: "contacto", "mision", "vision", "ubicacion" 
 
 ## 📊 Limitaciones Actuales
 
 - **Alcance específico**: Centrado únicamente en las cuatro carreras de ingeniería de la UNEFA
 - **Sin funcionalidades transaccionales**: No permite inscripciones directas o pagos
-- **Interacción estructurada**: Basada en patrones predefinidos, aunque busca naturalidad [31](#0-30) 
+- **Interacción estructurada**: Basada en patrones predefinidos, aunque busca naturalidad 
 
 ## 🔮 Futuras Mejoras
 
@@ -240,14 +240,14 @@ El sistema reconoce automáticamente términos relacionados con:
   - FAQs mejorados
   - Enlaces a recursos universitarios
   - Sistema de citas con orientadores
-- **Integración institucional**: Conexión con líneas de investigación de la UNEFA [32](#0-31) 
+- **Integración institucional**: Conexión con líneas de investigación de la UNEFA 
 
 ## 📝 Logging y Depuración
 
 El sistema incluye logging detallado para monitoreo:
 - Registro de respuestas obtenidas de datos locales vs. Gemini
 - Seguimiento de errores en la comunicación con la API
-- Información sobre la carga de datos al inicializar [33](#0-32) 
+- Información sobre la carga de datos al inicializar 
 
 ## 🤝 Contribución
 
