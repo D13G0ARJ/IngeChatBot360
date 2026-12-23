@@ -6,8 +6,6 @@
 
 # IngeChat 360° - UNEFA
 
-**[▶ Probar la demo en vivo](https://inge-chat-bot360-nexts.vercel.app)**
-
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
@@ -18,7 +16,7 @@ El proyecto tiene dos ediciones que comparten la misma base de conocimiento (`da
 
 | Edición | Tecnología | Para qué |
 |---|---|---|
-| **Web** | Next.js (React), desplegada en Vercel | Usarla desde el navegador, sin instalar nada: [demo en vivo](https://inge-chat-bot360-nexts.vercel.app) |
+| **Web** | Next.js (React) | Usarla desde el navegador; se ejecuta en local o se despliega en Vercel |
 | **Escritorio** | Python y CustomTkinter | Usarla en una PC, también sin conexión ni clave de IA |
 
 | Web | Escritorio |
@@ -73,7 +71,7 @@ Luego abre `http://localhost:3000`. Necesita la variable de entorno `GEMINI_API_
 ```
 
 ```bash
-curl -X POST https://inge-chat-bot360-nexts.vercel.app/api/chat \
+curl -X POST http://localhost:3000/api/chat \
   -H "Content-Type: application/json" \
   -d "{\"message\":\"Hola\",\"history\":[]}"
 ```
